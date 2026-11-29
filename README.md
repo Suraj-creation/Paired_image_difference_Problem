@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="Paired Image Difference Understanding project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Stereoscope pinpoints a change between two image slides" width="220">
 </p>
 
 <h1 align="center">Paired Image Difference Understanding</h1>
